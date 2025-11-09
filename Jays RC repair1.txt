@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Jay's RC Repair : Ponca City RC Fanatics</title>
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Use Inter font -->
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        /* Custom vibrant shadow using the Goldenrod accent */
+        .rc-shadow {
+            /* Now glows with Amber/Goldenrod color */
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.2), 0 2px 4px -2px rgba(0, 0, 0, 0.2), 0 0 20px rgba(252, 211, 77, 0.8); /* Amber 300 glow */
+        }
+        /* Electric racing stripe background effect for the hero */
+        .hero-bg {
+             /* Adjusted gradient to use new accent color */
+             background: linear-gradient(135deg, rgba(15, 23, 42, 0.9) 0%, rgba(109, 40, 217, 0.1) 50%, rgba(252, 211, 77, 0.1) 100%), url('https://placehold.co/1200x600/0f172a/6D28D9?text=RC+Action') no-repeat center center;
+             background-size: cover;
+        }
+    </style>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'rc-primary': '#6D28D9', // Violet 700 (Electric Base)
+                        'rc-accent': '#FCD34D', // Amber 300 (Goldenrod/Vibrant Pop)
+                        'rc-dark': '#0F172A',  // Slate 900 (Main Background)
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-rc-dark text-white min-h-screen">
+
+    <!-- Header & Navigation -->
+    <header class="bg-rc-dark shadow-xl py-4 border-b-4 border-rc-accent sticky top-0 z-30">
+        <div class="container mx-auto px-4 flex justify-between items-center">
+            <h1 class="text-3xl font-black text-rc-accent tracking-widest uppercase">
+                Jay's RC Repair
+            </h1>
+            <nav class="space-x-2 sm:space-x-4">
+                <a href="#process" class="text-gray-300 hover:text-rc-accent transition duration-200 text-sm md:text-base font-medium hidden sm:inline-block">Process</a>
+                <a href="#services" class="text-gray-300 hover:text-rc-accent transition duration-200 text-sm md:text-base font-medium">Services</a>
+                <a href="#gallery" class="text-gray-300 hover:text-rc-accent transition duration-200 text-sm md:text-base font-medium">Gallery</a>
+                <a href="#pricing" class="text-gray-300 hover:text-rc-accent transition duration-200 text-sm md:text-base font-medium">Pricing</a>
+                <a href="#faq" class="text-gray-300 hover:text-rc-accent transition duration-200 text-sm md:text-base font-medium hidden sm:inline-block">FAQ</a>
+                <a href="#connect" class="bg-rc-accent text-rc-dark px-4 py-1.5 rounded-full font-bold transition duration-300 hover:bg-yellow-300 transform hover:scale-105 text-sm md:text-base">Connect</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="text-center py-20 md:py-32 hero-bg relative overflow-hidden">
+        <div class="relative z-10 container mx-auto px-4 backdrop-blur-sm p-4 rounded-xl">
+            <h2 class="text-5xl md:text-8xl font-black mb-4 uppercase tracking-tighter text-white drop-shadow-lg">
+                Jay's Hired Hands RC Repair
+            </h2>
+            <p class="text-xl md:text-3xl text-gray-200 font-light max-w-4xl mx-auto mb-10">
+                Ponca City's local, garage-based expert for maintenance, upgrades, and precision RC repair.
+            </p>
+            <a href="#connect" class="inline-block bg-rc-accent text-rc-dark font-black py-4 px-10 rounded-full text-xl uppercase tracking-widest transition duration-300 hover:bg-yellow-300 transform hover:scale-105 rc-shadow">
+                Get Those Gears Turning!
+            </a>
+        </div>
+    </section>
+
+    <!-- Why Choose Us / Value Proposition -->
+    <section id="about" class="py-16 bg-rc-primary/10 border-b border-rc-accent">
+        <div class="container mx-auto px-4 grid grid-cols-1 md:grid-cols-3 gap-8 text-center">
+            <div class="p-4">
+                <div class="text-rc-accent text-4xl mb-3">🛠️</div>
+                <h3 class="text-2xl font-bold mb-2">Garage-Run Savings</h3>
+                <p class="text-gray-300">
+                    Low overhead means low hourly rates. Get professional service without the big shop price tag.
+                </p>
+            </div>
+            <div class="p-4">
+                <div class="text-rc-accent text-4xl mb-3">⚡</div>
+                <h3 class="text-2xl font-bold mb-2">Local RC Passion</h3>
+                <p class="text-gray-300">
+                    We're part of the Ponca City RC Fanatics community—we know and love these machines just like you.
+                </p>
+            </div>
+            <div class="p-4">
+                <div class="text-rc-accent text-4xl mb-3">⚙️</div>
+                <h3 class="text-2xl font-bold mb-2">Flexible Options</h3>
+                <p class="text-gray-300">
+                    Choose between our competitive $15/hr rate or a guaranteed flat rate for complex projects.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Repair Process Overview -->
+    <section id="process" class="py-16 md:py-24 bg-rc-dark/50 border-b border-rc-primary">
+        <div class="container mx-auto px-4 text-center">
+            <h2 class="text-4xl md:text-5xl font-black mb-12 text-rc-accent uppercase">
+                Our 3-Step Repair Process
+            </h2>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-12 items-start">
+                
+                <!-- Step 1 -->
+                <div class="relative">
+                    <div class="w-16 h-16 bg-rc-primary text-white rounded-full flex items-center justify-center text-3xl font-black mx-auto rc-shadow mb-4">1</div>
+                    <h3 class="text-2xl font-bold mb-3 text-rc-accent">Connect & Drop Off</h3>
+                    <p class="text-gray-300">
+                        Reach out via the **Ponca City RC Fanatics** group to start a ticket. We schedule a convenient time for drop-off at the garage.
+                    </p>
+                    <div class="hidden sm:block absolute top-8 right-0 w-full h-0.5 bg-gray-700 transform translate-x-1/2"></div>
+                </div>
+
+                <!-- Step 2 -->
+                <div class="relative">
+                    <div class="w-16 h-16 bg-rc-primary text-white rounded-full flex items-center justify-center text-3xl font-black mx-auto rc-shadow mb-4">2</div>
+                    <h3 class="text-2xl font-bold mb-3 text-rc-accent">Diagnosis & Quote</h3>
+                    <p class="text-gray-300">
+                        We diagnose the issue and provide a detailed quote (hourly or flat-rate). No work starts until you approve the price.
+                    </p>
+                    <div class="hidden sm:block absolute top-8 left-0 w-full h-0.5 bg-gray-700 transform -translate-x-1/2"></div>
+                </div>
+
+                <!-- Step 3 -->
+                <div class="relative">
+                    <div class="w-16 h-16 bg-rc-primary text-white rounded-full flex items-center justify-center text-3xl font-black mx-auto rc-shadow mb-4">3</div>
+                    <h3 class="text-2xl font-bold mb-3 text-rc-accent">Repair & Pickup</h3>
+                    <p class="text-gray-300">
+                        Your RC vehicle is professionally repaired and tested. We then arrange for easy pickup when the job is complete.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-16 md:py-24">
+        <div class="container mx-auto px-4">
+            <h2 class="text-4xl md:text-5xl font-black text-center mb-12 text-rc-primary uppercase">
+                Precision Repairs & Modifications
+            </h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+
+                <!-- Card 1: Electronics -->
+                <div class="bg-rc-dark p-6 rounded-xl rc-shadow border-t-4 border-rc-accent transition duration-300 hover:scale-[1.03] hover:shadow-2xl hover:border-rc-primary">
+                    <div class="text-rc-accent mb-4">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="mx-auto"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-3 text-rc-accent">Electronics & Power</h3>
+                    <ul class="space-y-2 text-gray-300 list-disc pl-5 text-left">
+                        <li>ESC Replacement, Setup, and Calibration</li>
+                        <li>Motor Swaps (Brushed to Brushless upgrades)</li>
+                        <li>Receiver/Transmitter Binding & Range Testing</li>
+                        <li>Servo Repair/Replacement for steering and throttle</li>
+                        <li>**Lights and Lighting Systems** (Installation/Repair)</li>
+                        <li>**Audio and Bluetooth speaker Systems** Integration</li>
+                    </ul>
+                </div>
+
+                <!-- Card 2: Mechanics -->
+                <div class="bg-rc-dark p-6 rounded-xl rc-shadow border-t-4 border-rc-accent transition duration-300 hover:scale-[1.03] hover:shadow-2xl hover:border-rc-primary">
+                    <div class="text-rc-accent mb-4">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="mx-auto"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-5.61 5.61a1 1 0 0 1-1.4 0L1.7 15.35a1 1 0 0 1 0-1.4l1.6-1.6a1 1 0 0 0 0-1.4L4.35 9.7a1 1 0 0 0-1.4 0l-1.6 1.6a1 1 0 1 0-1.4-1.4l.72-.72a8 8 0 0 0 10.65-10.65z"/><path d="m14 7 3-3"/></svg>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-3 text-rc-accent">Suspension & Drivetrain</h3>
+                    <ul class="space-y-2 text-gray-300 list-disc pl-5 text-left">
+                        <li>Damaged Suspension Arms & Links</li>
+                        <li>Shock Rebuilds, Oil Changes, and Spring Tuning</li>
+                        <li>Pinion and Spur Gear Replacement</li>
+                        <li>Differential Service and Maintenance</li>
+                    </ul>
+                </div>
+
+                <!-- Card 3: Modification & Diagnostics -->
+                <div class="bg-rc-dark p-6 rounded-xl rc-shadow border-t-4 border-rc-accent transition duration-300 hover:scale-[1.03] hover:shadow-2xl hover:border-rc-primary">
+                    <div class="text-rc-accent mb-4">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="mx-auto"><path d="M12.22 2h-.44a2 2 0 0 0-2 2v.18a2 2 0 0 1-1 1.73l-.43.25a2 2 0 0 1-2 0l-.15-.08a2 2 0 0 0-2.73.73l-.78 1.4a2 2 0 0 0 .73 2.73l.15.08a2 2 0 0 1 1 1.73v.53a2 2 0 0 1-1 1.74l-.15.09a2 2 0 0 0-.73 2.73l.78 1.4a2 2 0 0 0 2.73.73l.15-.08a2 2 0 0 1 2 0l.43.25a2 2 0 0 1 1 1.73v.18a2 2 0 0 0 2 2h.44a2 2 0 0 0 2-2v-.18a2 2 0 0 1 1-1.73l.43-.25a2 2 0 0 1 2 0l.15.08a2 2 0 0 0 2.73-.73l.78-1.4a2 2 0 0 0-.73-2.73l-.15-.08a2 2 0 0 1-1-1.73v-.53a2 2 0 0 1 1-1.74l-.15-.09a2 2 0 0 0 .73-2.73l-.78-1.4a2 2 0 0 0-2.73-.73l-.15.08a2 2 0 0 1-2 0l-.43-.25a2 2 0 0 1-1-1.73V4a2 2 0 0 0-2-2z"/><circle cx="12" cy="12" r="3"/></svg>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-3 text-rc-accent">Custom Builds & Tuning</h3>
+                    <ul class="space-y-2 text-gray-300 list-disc pl-5 text-left">
+                        <li>**Custom Works**</li>
+                        <li>Performance Modification Consultations (flat-rate pricing preferred)</li>
+                        <li>Pinpoint Diagnostic Checks for intermittent issues</li>
+                        <li>General Maintenance and Routine Calibration</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Leave A Review Section -->
+    <section id="reviews" class="py-16 md:py-24 bg-rc-dark/50 border-t border-b border-rc-primary">
+        <div class="container mx-auto px-4">
+            <h2 class="text-4xl md:text-5xl font-black text-center mb-12 text-rc-accent uppercase">
+                Leave a Review
+            </h2>
+            <div class="max-w-xl mx-auto bg-rc-dark p-8 rounded-xl rc-shadow border-t-4 border-rc-accent">
+                <p class="text-lg text-gray-300 mb-6 text-center">
+                    Had a great experience with our garage repair service? Let the Ponca City RC Fanatics community know!
+                </p>
+                
+                <form id="reviewForm" onsubmit="submitReview(event)">
+                    <!-- Name -->
+                    <div class="mb-4">
+                        <label for="name" class="block text-sm font-medium text-gray-300 mb-1">Your Name (or Nickname)</label>
+                        <input type="text" id="name" required class="w-full px-4 py-2 rounded-lg bg-gray-800 border border-gray-700 focus:ring-rc-primary focus:border-rc-primary text-white">
+                    </div>
+
+                    <!-- Vehicle Type -->
+                    <div class="mb-4">
+                        <label for="vehicle" class="block text-sm font-medium text-gray-300 mb-1">Vehicle Type Repaired (e.g., Traxxas Slash, Axial SCX)</label>
+                        <input type="text" id="vehicle" required class="w-full px-4 py-2 rounded-lg bg-gray-800 border border-gray-700 focus:ring-rc-primary focus:border-rc-primary text-white">
+                    </div>
+
+                    <!-- Rating -->
+                    <div class="mb-4">
+                        <label for="rating" class="block text-sm font-medium text-gray-300 mb-1">Overall Rating (1 to 5 Stars)</label>
+                        <select id="rating" required class="w-full px-4 py-2 rounded-lg bg-gray-800 border border-gray-700 focus:ring-rc-primary focus:border-rc-primary text-white appearance-none">
+                            <option value="">Select Rating</option>
+                            <option value="5">⭐⭐⭐⭐⭐ 5 Stars</option>
+                            <option value="4">⭐⭐⭐⭐ 4 Stars</option>
+                            <option value="3">⭐⭐⭐ 3 Stars</option>
+                            <option value="2">⭐⭐ 2 Stars</option>
+                            <option value="1">⭐ 1 Star</option>
+                        </select>
+                    </div>
+
+                    <!-- Review Text -->
+                    <div class="mb-6">
+                        <label for="reviewText" class="block text-sm font-medium text-gray-300 mb-1">Your Experience (1-2 paragraphs)</label>
+                        <textarea id="reviewText" rows="4" required class="w-full px-4 py-2 rounded-lg bg-gray-800 border border-gray-700 focus:ring-rc-primary focus:border-rc-primary text-white"></textarea>
+                    </div>
+
+                    <!-- Submit Button -->
+                    <button type="submit" class="w-full bg-rc-primary text-white font-black py-3 rounded-lg uppercase tracking-wider transition duration-300 hover:bg-violet-600 transform hover:scale-[1.01] rc-shadow">
+                        Submit My Review
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section id="pricing" class="py-16 md:py-24 bg-rc-dark/50 border-t border-b border-rc-primary">
+        <div class="container mx-auto px-4 text-center">
+            <h2 class="text-4xl md:text-5xl font-black mb-4 text-rc-accent uppercase">
+                Pricing Structure
+            </h2>
+            <p class="text-xl text-gray-300 max-w-2xl mx-auto mb-12">
+                Choose the payment option that maximizes your value and minimizes your downtime.
+            </p>
+
+            <div class="flex flex-col md:flex-row justify-center items-stretch gap-8">
+                <!-- Pricing Card 1: Hourly -->
+                <div class="w-full md:w-1/3 bg-rc-dark p-8 rounded-xl rc-shadow border-b-4 border-rc-primary transition duration-300 hover:shadow-yellow-500/50">
+                    <h3 class="text-3xl font-bold mb-4 text-rc-primary">Hourly Rate</h3>
+                    <p class="text-7xl font-black text-rc-accent mb-4">$15</p>
+                    <p class="text-xl text-gray-200 mb-6">per hour (plus parts)</p>
+                    <p class="text-gray-400">
+                        Ideal for quick fixes, light maintenance, and diagnostic work. Pay only for the time actually spent working on your RC.
+                    </p>
+                </div>
+
+                <!-- Pricing Card 2: Flat Rate -->
+                <div class="w-full md:w-1/3 bg-rc-dark p-8 rounded-xl rc-shadow border-b-4 border-rc-accent relative overflow-hidden transition duration-300 hover:shadow-violet-500/50">
+                    <span class="absolute top-0 right-0 bg-rc-primary text-white text-xs font-black px-3 py-1 rounded-bl-lg uppercase">Best for Big Jobs</span>
+                    <h3 class="text-3xl font-bold mb-4 text-rc-accent">Flat Rate Option</h3>
+                    <p class="text-7xl font-black text-white mb-4">Quoted</p>
+                    <p class="text-xl text-gray-200 mb-6">Guaranteed total price</p>
+                    <p class="text-gray-400">
+                        We provide a single, guaranteed cost for parts and labor before any work begins on complex repairs or custom builds.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQs & Quick Tips Section -->
+    <section id="faq" class="py-16 md:py-24">
+        <div class="container mx-auto px-4">
+            <h2 class="text-4xl md:text-5xl font-black text-center mb-12 text-rc-primary uppercase">
+                FAQ & Troubleshooting Tips
+            </h2>
+            <div class="max-w-3xl mx-auto space-y-6">
+                
+                <!-- FAQ Item 1 -->
+                <div class="bg-gray-800 p-5 rounded-xl border-l-4 border-rc-accent shadow-lg">
+                    <h3 class="text-xl font-bold text-rc-accent mb-2">Q: How long does a typical repair take?</h3>
+                    <p class="text-gray-300">
+                        A: Most standard repairs (e.g., servo replacement, arm swap) are completed within 1-3 days, depending on our queue and parts availability. Custom work may take longer. We'll give an estimated timeline with your quote.
+                    </p>
+                </div>
+
+                <!-- FAQ Item 2 -->
+                <div class="bg-gray-800 p-5 rounded-xl border-l-4 border-rc-accent shadow-lg">
+                    <h3 class="text-xl font-bold text-rc-accent mb-2">Q: What payment methods do you accept?</h3>
+                    <p class="text-gray-300">
+                        A: We accept cash, Venmo, or PayPal. Payment is collected upon successful completion and pickup of your repaired RC vehicle.
+                    </p>
+                </div>
+
+                <!-- Tip Item 3 -->
+                <div class="bg-gray-800 p-5 rounded-xl border-l-4 border-rc-primary shadow-lg">
+                    <h3 class="text-xl font-bold text-rc-primary mb-2">Tip: Check Your Pinion Gap!</h3>
+                    <p class="text-gray-300">
+                        A common failure point is an incorrect gear mesh. If you hear a grinding noise, immediately check the gap between your pinion and spur gear. A piece of thin paper slid between the gears should fit perfectly. Stop running the vehicle if the noise persists!
+                    </p>
+                </div>
+
+                <!-- Tip Item 4 -->
+                <div class="bg-gray-800 p-5 rounded-xl border-l-4 border-rc-primary shadow-lg">
+                    <h3 class="text-xl font-bold text-rc-primary mb-2">Tip: Battery Storage is Key</h3>
+                    <p class="text-gray-300">
+                        For LiPo batteries, always store them at a "storage voltage" (typically 3.8V per cell) if you won't be using the RC for more than a few days. Storing them fully charged or fully depleted can significantly reduce their lifespan.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Showcase Section -->
+    <section id="gallery" class="py-16 md:py-24 bg-rc-primary/10 border-t border-b border-rc-accent">
+        <div class="container mx-auto px-4">
+            <h2 class="text-4xl md:text-5xl font-black text-center mb-12 text-rc-accent uppercase">
+                Featured Work & Custom Builds
+            </h2>
+            <p class="text-xl text-gray-300 text-center max-w-4xl mx-auto mb-12">
+                A look at some of the vehicles we've brought back to life, tuned for performance, or customized for unique looks.
+            </p>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Gallery Item 1 -->
+                <div class="rounded-xl overflow-hidden shadow-2xl transition duration-300 hover:scale-[1.03] rc-shadow group">
+                    <img src="https://placehold.co/600x400/6D28D9/FCD34D?text=Race+Truggy+Repair" alt="Repaired Race Truggy" class="w-full h-auto object-cover border-b-4 border-rc-primary group-hover:border-rc-accent transition duration-300">
+                    <div class="p-4 bg-rc-dark">
+                        <p class="text-lg font-bold text-rc-accent">Full Drivetrain Overhaul</p>
+                        <p class="text-sm text-gray-400">Traxxas E-Revo 2.0</p>
+                    </div>
+                </div>
+                
+                <!-- Gallery Item 2 -->
+                <div class="rounded-xl overflow-hidden shadow-2xl transition duration-300 hover:scale-[1.03] rc-shadow group">
+                    <img src="https://placehold.co/600x400/6D28D9/FCD34D?text=Custom+Crawler+Mod" alt="Custom Crawler Modification" class="w-full h-auto object-cover border-b-4 border-rc-primary group-hover:border-rc-accent transition duration-300">
+                    <div class="p-4 bg-rc-dark">
+                        <p class="text-lg font-bold text-rc-accent">Lights, Sound & Suspension Lift</p>
+                        <p class="text-sm text-gray-400">Axial SCX10 II</p>
+                    </div>
+                </div>
+
+                <!-- Gallery Item 3 -->
+                <div class="rounded-xl overflow-hidden shadow-2xl transition duration-300 hover:scale-[1.03] rc-shadow group">
+                    <img src="https://placehold.co/600x400/6D28D9/FCD34D?text=Drift+Car+Tuning" alt="Drift Car Tuning" class="w-full h-auto object-cover border-b-4 border-rc-primary group-hover:border-rc-accent transition duration-300">
+                    <div class="p-4 bg-rc-dark">
+                        <p class="text-lg font-bold text-rc-accent">ESC & Gyro Calibration</p>
+                        <p class="text-sm text-gray-400">Yokomo YD-2</p>
+                    </div>
+                </div>
+                
+                <!-- Gallery Item 4 -->
+                <div class="rounded-xl overflow-hidden shadow-2xl transition duration-300 hover:scale-[1.03] rc-shadow group">
+                    <img src="https://placehold.co/600x400/6D28D9/FCD34D?text=Servo+Replacement" alt="Servo Replacement on RC Buggy" class="w-full h-auto object-cover border-b-4 border-rc-primary group-hover:border-rc-accent transition duration-300">
+                    <div class="p-4 bg-rc-dark">
+                        <p class="text-lg font-bold text-rc-accent">High-Torque Servo Installation</p>
+                        <p class="text-sm text-gray-400">Arrma Senton</p>
+                    </div>
+                </div>
+
+                <!-- Gallery Item 5 -->
+                <div class="rounded-xl overflow-hidden shadow-2xl transition duration-300 hover:scale-[1.03] rc-shadow group">
+                    <img src="https://placehold.co/600x400/6D28D9/FCD34D?text=Motor+Swap+Upgrade" alt="Motor swap upgrade" class="w-full h-auto object-cover border-b-4 border-rc-primary group-hover:border-rc-accent transition duration-300">
+                    <div class="p-4 bg-rc-dark">
+                        <p class="text-lg font-bold text-rc-accent">Brushed to Brushless Upgrade</p>
+                        <p class="text-sm text-gray-400">Rustler VXL</p>
+                    </div>
+                </div>
+
+                <!-- Gallery Item 6 -->
+                <div class="rounded-xl overflow-hidden shadow-2xl transition duration-300 hover:scale-[1.03] rc-shadow group">
+                    <img src="https://placehold.co/600x400/6D28D9/FCD34D?text=Shocks+Rebuild" alt="Shock rebuild service" class="w-full h-auto object-cover border-b-4 border-rc-primary group-hover:border-rc-accent transition duration-300">
+                    <div class="p-4 bg-rc-dark">
+                        <p class="text-lg font-bold text-rc-accent">Full Shock Rebuild & Oil Change</p>
+                        <p class="text-sm text-gray-400">HPI Savage</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Connect / Location Section -->
+    <section id="connect" class="py-16 md:py-24 bg-rc-dark/50">
+        <div class="container mx-auto px-4 text-center">
+            <h2 class="text-4xl md:text-5xl font-black mb-8 text-rc-primary uppercase">
+                Let's Get Your Project Started
+            </h2>
+
+            <!-- Contact Box -->
+            <div class="bg-rc-dark p-8 md:p-12 rounded-xl max-w-3xl mx-auto rc-shadow border-b-4 border-rc-accent">
+                <p class="text-xl text-gray-200 mb-6">
+                    Our local, private garage service ensures personalized attention and focused expertise for every vehicle.
+                </p>
+
+                <h3 class="text-2xl font-bold mb-4 text-rc-accent">Your Repair Connection Point</h3>
+                <p class="text-lg text-gray-300 mb-8">
+                    Since direct links to our private community aren't possible, we use the Facebook group for all initial contact and quoting.
+                </p>
+
+                <!-- Call to Action Buttons -->
+                <div class="flex flex-col sm:flex-row justify-center gap-4">
+                    <a href="#" onclick="alert('Please search for our group on Facebook: Ponca City RC Fanatics. Once approved, you can request a quote from an Admin!'); return false;" class="bg-rc-accent text-rc-dark font-black py-3 px-6 rounded-lg text-lg uppercase tracking-wider transition duration-300 hover:bg-yellow-300 transform hover:scale-105 rc-shadow">
+                        Request a Quote via Group Admin
+                    </a>
+                </div>
+
+                <div class="mt-8 pt-6 border-t border-gray-700">
+                    <h4 class="text-xl font-semibold mb-3 text-rc-primary">Join the Community!</h4>
+                    <p class="text-gray-300">
+                        Search for the private Facebook group:
+                        <span class="block text-white font-black text-2xl mt-1">
+                            Ponca City RC Fanatics
+                        </span>
+                        Join us for repair discussions, local events, and fellow enthusiast connection!
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-rc-dark py-6 mt-10 border-t border-rc-primary">
+        <div class="container mx-auto px-4 text-center text-gray-400">
+            &copy; 2025 PC RC Repair. Proudly serving the Ponca City RC community.
+        </div>
+    </footer>
+
+    <!-- Simple Custom Alert Implementation (replaces native alert) -->
+    <div id="custom-alert" class="hidden fixed inset-0 bg-black bg-opacity-70 z-50 flex items-center justify-center p-4" onclick="document.getElementById('custom-alert').classList.add('hidden')">
+        <div class="bg-rc-dark border-b-4 border-rc-accent p-8 rounded-xl max-w-sm w-full rc-shadow" onclick="event.stopPropagation()">
+            <h4 class="text-2xl font-bold text-rc-accent mb-4">Message Received!</h4>
+            <p id="alert-message" class="text-gray-300 mb-6"></p>
+            <button onclick="document.getElementById('custom-alert').classList.add('hidden')" class="bg-rc-primary text-white py-2 px-4 rounded-lg font-semibold hover:bg-violet-600 transition duration-200">
+                Awesome!
+            </button>
+        </div>
+    </div>
+
+    <script>
+        // Custom alert function to replace native alert() and modify its title
+        window.alert = function(message) {
+            const alertBox = document.getElementById('custom-alert');
+            const alertTitle = alertBox.querySelector('h4');
+            const alertButton = alertBox.querySelector('button');
+            const alertMessage = document.getElementById('alert-message');
+            
+            // Default settings for the Facebook prompt
+            alertTitle.textContent = "Group Access Required";
+            alertButton.textContent = "Got it!";
+
+            // If the message is a review success, update the title/button text
+            if (message.includes('Your') && message.includes('review has been received')) {
+                alertTitle.textContent = "Review Submitted!";
+                alertButton.textContent = "Awesome!";
+            }
+            
+            alertMessage.textContent = message;
+            alertBox.classList.remove('hidden');
+        };
+
+        // Review submission handler
+        function submitReview(event) {
+            event.preventDefault(); // Stop form from submitting and reloading page
+            
+            const name = document.getElementById('name').value;
+            const rating = document.getElementById('rating').value;
+            
+            // Custom success message
+            const successMessage = `Thank you, ${name}! Your ${rating}-star review has been received and will be reviewed by an Admin before posting. We appreciate your feedback!`;
+            
+            window.alert(successMessage);
+            
+            // Clear the form
+            document.getElementById('reviewForm').reset();
+        }
+
+        // Re-route the click action to use the custom alert for connect CTA
+        document.querySelector('a[href="#"]').onclick = function(e) {
+            e.preventDefault();
+            window.alert('Please search for our group on Facebook: Ponca City RC Fanatics. Once approved, you can request a quote from an Admin!');
+        };
+    </script>
+</body>
+</html>
